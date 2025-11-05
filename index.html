@@ -1,0 +1,1415 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ultraman Alvi - Peraturan Sportbook Lengkap</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        :root {
+            --primary: #0a1f3a;
+            --secondary: #1a3a5f;
+            --accent: #ff6b00;
+            --gold: #d4af37;
+            --light: #f8f9fa;
+            --dark: #212529;
+            --gradient: linear-gradient(135deg, var(--primary) 0%, var(--secondary) 100%);
+            --shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+            --transition: all 0.3s ease;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: #f0f2f5;
+            color: var(--dark);
+            line-height: 1.6;
+            overflow-x: hidden;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        /* Header Styles */
+        header {
+            background: var(--gradient);
+            color: white;
+            padding: 15px 0;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            box-shadow: var(--shadow);
+        }
+
+        .header-content {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+
+        .logo img {
+            height: 60px;
+            filter: drop-shadow(0 0 5px rgba(255, 255, 255, 0.3));
+        }
+
+        .logo h1 {
+            font-size: 1.8rem;
+            font-weight: 700;
+            text-shadow: 0 2px 5px rgba(0, 0, 0, 0.3);
+        }
+
+        .logo span {
+            color: var(--gold);
+        }
+
+        nav ul {
+            display: flex;
+            list-style: none;
+            gap: 25px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            font-weight: 500;
+            padding: 8px 15px;
+            border-radius: 5px;
+            transition: var(--transition);
+            position: relative;
+        }
+
+        nav a:hover, nav a.active {
+            background-color: rgba(255, 255, 255, 0.1);
+            color: var(--gold);
+        }
+
+        nav a::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 50%;
+            width: 0;
+            height: 2px;
+            background: var(--gold);
+            transition: var(--transition);
+            transform: translateX(-50%);
+        }
+
+        nav a:hover::after, nav a.active::after {
+            width: 80%;
+        }
+
+        .mobile-menu {
+            display: none;
+            font-size: 1.5rem;
+            cursor: pointer;
+        }
+
+        /* Hero Section */
+        .hero {
+            background: var(--gradient);
+            color: white;
+            padding: 80px 0;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: url('data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMTAwJSIgaGVpZ2h0PSIxMDAlIiB2aWV3Qm94PSIwIDAgMTAwMCAxMDAwIiBwcmVzZXJ2ZUFzcGVjdFJhdGlvPSJub25lIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPjxyZWN0IHdpZHRoPSIxMDAwIiBoZWlnaHQ9IjEwMDAiIGZpbGw9IiMwYTFmM2EiPjwvcmVjdD48cGF0aCBkPSJNMCwwIEwxMDAwLDUwMCBMMCwxMDAwIFoiIGZpbGw9IiMxYTNhNWYiIG9wYWNpdHk9IjAuMyI+PC9wYXRoPjxwYXRoIGQ9Ik0wLDAgTDUwMCwxMDAwIEwxMDAwLDAgWiIgZmlsbD0iIzFiM2M2MCIgb3BhY2l0eT0iMC4yIj48L3BhdGg+PC9zdmc+');
+            opacity: 0.3;
+        }
+
+        .hero-content {
+            position: relative;
+            z-index: 1;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .hero h2 {
+            font-size: 3rem;
+            margin-bottom: 20px;
+            text-shadow: 0 2px 10px rgba(0, 0, 0, 0.3);
+            animation: fadeInUp 1s ease;
+        }
+
+        .hero p {
+            font-size: 1.2rem;
+            margin-bottom: 30px;
+            opacity: 0.9;
+            animation: fadeInUp 1s ease 0.2s both;
+        }
+
+        .cta-button {
+            display: inline-block;
+            background: var(--accent);
+            color: white;
+            padding: 12px 30px;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 1.1rem;
+            transition: var(--transition);
+            box-shadow: 0 5px 15px rgba(255, 107, 0, 0.4);
+            animation: fadeInUp 1s ease 0.4s both;
+        }
+
+        .cta-button:hover {
+            background: #ff8533;
+            transform: translateY(-3px);
+            box-shadow: 0 8px 20px rgba(255, 107, 0, 0.5);
+        }
+
+        /* Section Styles */
+        section {
+            padding: 80px 0;
+        }
+
+        .section-title {
+            text-align: center;
+            margin-bottom: 50px;
+            position: relative;
+        }
+
+        .section-title h2 {
+            font-size: 2.5rem;
+            color: var(--primary);
+            margin-bottom: 15px;
+            display: inline-block;
+        }
+
+        .section-title h2::after {
+            content: '';
+            position: absolute;
+            bottom: -10px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 80px;
+            height: 4px;
+            background: var(--accent);
+            border-radius: 2px;
+        }
+
+        .section-title p {
+            color: #666;
+            max-width: 700px;
+            margin: 0 auto;
+        }
+
+        /* Rules Section */
+        .rules-container {
+            background: white;
+            border-radius: 15px;
+            box-shadow: var(--shadow);
+            overflow: hidden;
+        }
+
+        .rules-tabs {
+            display: flex;
+            background: var(--gradient);
+            overflow-x: auto;
+        }
+
+        .rules-tab {
+            padding: 15px 25px;
+            color: white;
+            cursor: pointer;
+            transition: var(--transition);
+            white-space: nowrap;
+            border-bottom: 3px solid transparent;
+            font-weight: 500;
+        }
+
+        .rules-tab:hover, .rules-tab.active {
+            background: rgba(255, 255, 255, 0.1);
+            border-bottom: 3px solid var(--gold);
+        }
+
+        .rules-content {
+            padding: 30px;
+            max-height: 600px;
+            overflow-y: auto;
+        }
+
+        .rules-category {
+            display: none;
+            animation: fadeIn 0.5s ease;
+        }
+
+        .rules-category.active {
+            display: block;
+        }
+
+        .rule-item {
+            margin-bottom: 25px;
+            padding-bottom: 25px;
+            border-bottom: 1px solid #eee;
+        }
+
+        .rule-item:last-child {
+            margin-bottom: 0;
+            border-bottom: none;
+        }
+
+        .rule-title {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            margin-bottom: 10px;
+            cursor: pointer;
+        }
+
+        .rule-title h3 {
+            font-size: 1.2rem;
+            color: var(--primary);
+        }
+
+        .rule-icon {
+            color: var(--accent);
+            font-size: 1.2rem;
+            transition: var(--transition);
+        }
+
+        .rule-title.active .rule-icon {
+            transform: rotate(90deg);
+        }
+
+        .rule-details {
+            display: none;
+            padding-left: 30px;
+            color: #555;
+        }
+
+        .rule-title.active + .rule-details {
+            display: block;
+            animation: slideDown 0.3s ease;
+        }
+
+        /* Features Section */
+        .features-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+        }
+
+        .feature-card {
+            background: white;
+            border-radius: 15px;
+            padding: 30px;
+            box-shadow: var(--shadow);
+            transition: var(--transition);
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .feature-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 5px;
+            background: var(--accent);
+        }
+
+        .feature-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 30px rgba(0, 0, 0, 0.15);
+        }
+
+        .feature-icon {
+            font-size: 3rem;
+            color: var(--accent);
+            margin-bottom: 20px;
+        }
+
+        .feature-card h3 {
+            font-size: 1.5rem;
+            margin-bottom: 15px;
+            color: var(--primary);
+        }
+
+        /* FAQ Section */
+        .faq-container {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .faq-item {
+            background: white;
+            border-radius: 10px;
+            margin-bottom: 15px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+            overflow: hidden;
+        }
+
+        .faq-question {
+            padding: 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            cursor: pointer;
+            transition: var(--transition);
+        }
+
+        .faq-question:hover {
+            background: #f8f9fa;
+        }
+
+        .faq-question h3 {
+            font-size: 1.1rem;
+            color: var(--primary);
+        }
+
+        .faq-toggle {
+            color: var(--accent);
+            transition: var(--transition);
+        }
+
+        .faq-item.active .faq-toggle {
+            transform: rotate(180deg);
+        }
+
+        .faq-answer {
+            padding: 0 20px;
+            max-height: 0;
+            overflow: hidden;
+            transition: var(--transition);
+        }
+
+        .faq-item.active .faq-answer {
+            padding: 0 20px 20px;
+            max-height: 500px;
+        }
+
+        /* Footer */
+        footer {
+            background: var(--gradient);
+            color: white;
+            padding: 60px 0 30px;
+        }
+
+        .footer-content {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 40px;
+            margin-bottom: 40px;
+        }
+
+        .footer-column h3 {
+            font-size: 1.3rem;
+            margin-bottom: 20px;
+            position: relative;
+            padding-bottom: 10px;
+        }
+
+        .footer-column h3::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 40px;
+            height: 3px;
+            background: var(--gold);
+        }
+
+        .footer-links {
+            list-style: none;
+        }
+
+        .footer-links li {
+            margin-bottom: 10px;
+        }
+
+        .footer-links a {
+            color: rgba(255, 255, 255, 0.8);
+            text-decoration: none;
+            transition: var(--transition);
+        }
+
+        .footer-links a:hover {
+            color: var(--gold);
+            padding-left: 5px;
+        }
+
+        .social-links {
+            display: flex;
+            gap: 15px;
+            margin-top: 20px;
+        }
+
+        .social-links a {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 40px;
+            height: 40px;
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: 50%;
+            color: white;
+            transition: var(--transition);
+        }
+
+        .social-links a:hover {
+            background: var(--accent);
+            transform: translateY(-3px);
+        }
+
+        .copyright {
+            text-align: center;
+            padding-top: 30px;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            color: rgba(255, 255, 255, 0.7);
+            font-size: 0.9rem;
+        }
+
+        /* Back to Top Button */
+        .back-to-top {
+            position: fixed;
+            bottom: 30px;
+            right: 30px;
+            width: 50px;
+            height: 50px;
+            background: var(--accent);
+            color: white;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.2rem;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+            cursor: pointer;
+            transition: var(--transition);
+            opacity: 0;
+            visibility: hidden;
+            z-index: 999;
+        }
+
+        .back-to-top.active {
+            opacity: 1;
+            visibility: visible;
+        }
+
+        .back-to-top:hover {
+            background: #ff8533;
+            transform: translateY(-3px);
+        }
+
+        /* Animations */
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+            }
+            to {
+                opacity: 1;
+            }
+        }
+
+        @keyframes slideDown {
+            from {
+                opacity: 0;
+                max-height: 0;
+            }
+            to {
+                opacity: 1;
+                max-height: 500px;
+            }
+        }
+
+        /* Responsive Styles */
+        @media (max-width: 992px) {
+            .hero h2 {
+                font-size: 2.5rem;
+            }
+            
+            nav ul {
+                gap: 15px;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .mobile-menu {
+                display: block;
+            }
+            
+            nav {
+                position: fixed;
+                top: 90px;
+                left: 0;
+                width: 100%;
+                background: var(--gradient);
+                padding: 20px;
+                box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+                transform: translateY(-100%);
+                opacity: 0;
+                transition: var(--transition);
+                z-index: 999;
+            }
+            
+            nav.active {
+                transform: translateY(0);
+                opacity: 1;
+            }
+            
+            nav ul {
+                flex-direction: column;
+                gap: 10px;
+            }
+            
+            nav a {
+                display: block;
+                padding: 12px 15px;
+            }
+            
+            .hero h2 {
+                font-size: 2rem;
+            }
+            
+            .section-title h2 {
+                font-size: 2rem;
+            }
+        }
+
+        @media (max-width: 576px) {
+            .hero {
+                padding: 60px 0;
+            }
+            
+            .hero h2 {
+                font-size: 1.8rem;
+            }
+            
+            .section-title h2 {
+                font-size: 1.8rem;
+            }
+            
+            .rules-content {
+                padding: 20px;
+            }
+            
+            .feature-card {
+                padding: 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <img src="https://i.ibb.co/yFW7Jtg8/d8ef364a1b90.png" alt="Ultraman Alvi Logo">
+                    <h1>ULTRAMAN <span>ALVI</span></h1>
+                </div>
+                <div class="mobile-menu">
+                    <i class="fas fa-bars"></i>
+                </div>
+                <nav>
+                    <ul>
+                        <li><a href="#" class="active" data-target="beranda">Beranda</a></li>
+                        <li><a href="#peraturan" data-target="peraturan">Peraturan</a></li>
+                        <li><a href="#fitur" data-target="fitur">Fitur</a></li>
+                        <li><a href="#faq" data-target="faq">FAQ</a></li>
+                        <li><a href="#kontak" data-target="kontak">Kontak</a></li>
+                    </ul>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="beranda">
+        <div class="container">
+            <div class="hero-content">
+                <h2>Peraturan Sportbook Terlengkap</h2>
+                <p>Platform taruhan olahraga terpercaya dengan pengalaman bermain yang aman, adil, dan menghibur. Temukan semua informasi yang Anda butuhkan tentang peraturan permainan sportbook di sini.</p>
+                <a href="#peraturan" class="cta-button">Lihat Peraturan <i class="fas fa-arrow-right"></i></a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Peraturan Section -->
+    <section id="peraturan">
+        <div class="container">
+            <div class="section-title">
+                <h2>Peraturan Sportbook</h2>
+                <p>Pelajari aturan main lengkap untuk berbagai jenis taruhan olahraga yang tersedia di platform kami</p>
+            </div>
+            <div class="rules-container">
+                <div class="rules-tabs">
+                    <div class="rules-tab active" data-tab="jenis-taruhan">Jenis Taruhan</div>
+                    <div class="rules-tab" data-tab="peraturan-umum">Peraturan Umum</div>
+                    <div class="rules-tab" data-tab="olahraga-khusus">Olahraga Khusus</div>
+                    <div class="rules-tab" data-tab="taruhan-langsung">Taruhan Langsung</div>
+                    <div class="rules-tab" data-tab="pembayaran">Pembayaran</div>
+                </div>
+                <div class="rules-content">
+                    <!-- Jenis Taruhan -->
+                    <div class="rules-category active" id="jenis-taruhan">
+                        <div class="rule-item">
+                            <div class="rule-title">
+                                <i class="fas fa-chevron-right rule-icon"></i>
+                                <h3>1X2 (BABAK PERTAMA, BABAK KEDUA & BABAK PENUH)</h3>
+                            </div>
+                            <div class="rule-details">
+                                <p>1.1 Taruhan dapat dilakukan dengan memilih antara Tim Tuan Rumah Menang, Seri, atau Tim Tamu menang.</p>
+                                <p>1.2 Taruhan akan diselesaikan pada akhir dari permainan dengan durasi yang semestinya, tidak termasuk babak tambahan dan tendangan penalti (jika ada).</p>
+                            </div>
+                        </div>
+                        <div class="rule-item">
+                            <div class="rule-title">
+                                <i class="fas fa-chevron-right rule-icon"></i>
+                                <h3>HANDICAP ASIA (SPREAD)</h3>
+                            </div>
+                            <div class="rule-details">
+                                <p>2.1 Handicap Asia adalah jenis taruhan di mana bookmaker memberikan handicap kepada tim dalam suatu pertandingan sebelum pertandingan tersebut dimulai.</p>
+                                <p>2.2 Untuk memenangkan taruhan, Pengguna Akhir, daripada mendukung tim untuk menang, lebih bertaruh untuk mengatasi handicap tersebut.</p>
+                            </div>
+                        </div>
+                        <div class="rule-item">
+                            <div class="rule-title">
+                                <i class="fas fa-chevron-right rule-icon"></i>
+                                <h3>TEBAK SKOR - BABAK PERTAMA, BABAK KEDUA & BABAK PENUH</h3>
+                            </div>
+                            <div class="rule-details">
+                                <p>3.1 Untuk Tebak Skor Babak 1:</p>
+                                <p>(a) Taruhan dilakukan dengan memprediksi hasil atau skor yang tepat pada akhir Babak 1 dari suatu pertandingan.</p>
+                                <p>(b) Taruhan diselesaikan berdasarkan skor akhir babak 1 dari suatu pertandingan, termasuk waktu tambahan dan waktu jeda.</p>
+                            </div>
+                        </div>
+                        <div class="rule-item">
+                            <div class="rule-title">
+                                <i class="fas fa-chevron-right rule-icon"></i>
+                                <h3>KESEMPATAN GANDA - BABAK PERTAMA, BABAK KEDUA & BABAK PENUH</h3>
+                            </div>
+                            <div class="rule-details">
+                                <p>4.1 Kesempatan ganda hampir menyerupai taruhan 1X2 kecuali Pengguna Akhir dapat memasang taruhan pada dua dari tiga kemungkinan dengan cara memilih pilihan berikut: Tim Tuan Rumah Menang atau Tim Tamu Menang; Seri atau Tim Tamu menang; atau Seri atau Tim Tuan Rumah Menang.</p>
+                                <p>4.2 Jika satu dari dua kemungkinan hasil tercapai, taruhan akan dinyatakan menang.</p>
+                            </div>
+                        </div>
+                        <div class="rule-item">
+                            <div class="rule-title">
+                                <i class="fas fa-chevron-right rule-icon"></i>
+                                <h3>PERTAMA UNTUK MULAI</h3>
+                            </div>
+                            <div class="rule-details">
+                                <p>Memprediksi tim atau peserta yang akan memulai permainan/pertandingan/event terlebih dahulu.</p>
+                            </div>
+                        </div>
+                        <div class="rule-item">
+                            <div class="rule-title">
+                                <i class="fas fa-chevron-right rule-icon"></i>
+                                <h3>BABAK 1/BABAK PENUH</h3>
+                            </div>
+                            <div class="rule-details">
+                                <p>Taruhan pada hasil babak 1 dan babak penuh dari suatu pertandingan, (harap diperhatikan bahwa taruhan dinyatakan tidak berlaku jika pertandingan dimainkan dalam format waktu yang tidak disebutkan secara jelas pada Peraturan Pertaruhan Olahraga Tertentu).</p>
+                            </div>
+                        </div>
+                        <div class="rule-item">
+                            <div class="rule-title">
+                                <i class="fas fa-chevron-right rule-icon"></i>
+                                <h3>TARUHAN BERGANDA (MIX PARLAY)</h3>
+                            </div>
+                            <div class="rule-details">
+                                <p>Mix Parlay adalah taruhan yang menggabungkan beberapa pilihan dari permainan atau pertandingan berbeda yang ditawarkan oleh bookmaker untuk bertaruh. Mix parlay yang menggabungkan pilihan berbeda dalam satu permainan atau pertandingan yang sama tidak diperbolehkan dikarenakan hasilnya mempengaruhi satu sama lain.</p>
+                            </div>
+                        </div>
+                        <div class="rule-item">
+                            <div class="rule-title">
+                                <i class="fas fa-chevron-right rule-icon"></i>
+                                <h3>BET BUILDER</h3>
+                            </div>
+                            <div class="rule-details">
+                                <p>Bet Builder adalah taruhan yang menggabungkan beberapa pilihan taruhan regular menjadi sebuah taruhan tunggal. Tidak diperkenankan untuk menggabungkan beberapa taruhan reguler dari pertandingan lainnya atau lebih dari satu pertandingan.</p>
+                                <p>8.1 Sebuah 'taruhan' merupakan beberapa pilihan taruhan reguler yang membentuk slip taruhan Bet Builder. Sebuah 'pilihan' mengacu pada pilihan tunggal dari taruhan reguler. 'Taruhan' itu sendiri terdiri dari kombinasi dari seluruh pilihan yang dipilih.</p>
+                                <p>8.2 Jika salah satu pilihan dalam taruhan dinyatakan tidak berlaku, maka slip taruhan tersebut juga dinyatakan tidak berlaku.</p>
+                            </div>
+                        </div>
+                        <div class="rule-item">
+                            <div class="rule-title">
+                                <i class="fas fa-chevron-right rule-icon"></i>
+                                <h3>MONEY LINE /HEAD TO HEAD</h3>
+                            </div>
+                            <div class="rule-details">
+                                <p>Taruhan money line / Head to Head adalah taruhan yang ditempatkan pada hasil dari suatu pertandingan antara dua kompetitor yang dipasangkan. Apabila terdapat hasil seri maka semua taruhan akan dikembalikan dengan harga terhitung 1.00.</p>
+                            </div>
+                        </div>
+                        <div class="rule-item">
+                            <div class="rule-title">
+                                <i class="fas fa-chevron-right rule-icon"></i>
+                                <h3>NEXT GOL</h3>
+                            </div>
+                            <div class="rule-details">
+                                <p>10.1 Memprediksi tim yang akan mencetak skor selanjutnya pada suatu pertandingan dalam waktu bermain yang reguler.</p>
+                                <p>10.2 Gol bunuh diri akan dihitung untuk tim lawan sebagai tim yang mendapatkan gol.</p>
+                                <p>10.3 Taruhan akan dikembalikan jika pertandingan ditinggalkan kecuali jika hasilnya telah ditentukan tanpa syarat.</p>
+                            </div>
+                        </div>
+                        <div class="rule-item">
+                            <div class="rule-title">
+                                <i class="fas fa-chevron-right rule-icon"></i>
+                                <h3>GANJIL/GENAP</h3>
+                            </div>
+                            <div class="rule-details">
+                                <p>Taruhan diselesaikan berdasarkan pada jumlah keseluruhan dari poin/gol (yang menghasilkan angka ganjil atau genap) dalam suatu pertandingan atau serangkaian pertandingan di mana taruhan tersebut dipasang. Skor 0-0 dianggap sebagai genap.</p>
+                            </div>
+                        </div>
+                        <div class="rule-item">
+                            <div class="rule-title">
+                                <i class="fas fa-chevron-right rule-icon"></i>
+                                <h3>OUTRIGHT</h3>
+                            </div>
+                            <div class="rule-details">
+                                <p>12.1 Taruhan Outright melibatkan pemilihan dari:</p>
+                                <p>(a) pemenang pada suatu turnamen, liga, balapan, atau event ("Event Olahraga") (atau bagian atau aspek manapun darinya); atau</p>
+                                <p>(b) sebuah tim atau seorang kompetitor untuk meraih posisi tertentu atau meliputi beberapa posisi yang dimana ditentukan oleh Operator, pada sebuah Event Olahraga (atau bagian atau aspek manapun darinya); atau</p>
+                                <p>(c) dua tim atau lebih atau gabungan sejumlah kompetitor untuk meraih posisi tertentu atau meliputi beberapa posisi yang dimana ditentukan oleh Operator, pada sebuah Event Olahraga (atau bagian atau aspek manapun darinya);</p>
+                                <p>baik sebelum dimulainya ataupun dalam tahap manapun pada suatu Event Olahraga (atau bagian atau aspek apapun darinya) selama keputusan akan hasil akhir belum tercapai.</p>
+                            </div>
+                        </div>
+                        <div class="rule-item">
+                            <div class="rule-title">
+                                <i class="fas fa-chevron-right rule-icon"></i>
+                                <h3>ATAS/BAWAH (TOTAL GOL ATAS/BAWAH) (BABAK 1, BABAK KEDUA & BABAK PENUH)</h3>
+                            </div>
+                            <div class="rule-details">
+                                <p>Taruhan diselesaikan berdasarkan pada jumlah keseluruhan poin/gol yang dicapai (menghasilkan angka di atas atau di bawah dari jumlah target yang ditetapkan oleh Operator) dalam suatu pertandingan atau serangkaian pertandingan di mana taruhan tersebut dipasang.</p>
+                            </div>
+                        </div>
+                        <div class="rule-item">
+                            <div class="rule-title">
+                                <i class="fas fa-chevron-right rule-icon"></i>
+                                <h3>TARUHAN BERPERIODE</h3>
+                            </div>
+                            <div class="rule-details">
+                                <p>14.1 Taruhan berperiode berarti penempatan taruhan pada segmen yang berbeda dari suatu permainan (misalnya kuarter, babak, periode, set, putaran atau overs)</p>
+                                <p>14.2 Pada Taruhan berperiode, segmen harus diselesaikan agar taruhan dinyatakan berlaku.</p>
+                                <p>14.3 Pada Taruhan berperiode, tambahan waktu atau babak tambahan tidak termasuk dalam penentuan skor apabila tidak dinyatakan.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Peraturan Umum -->
+                    <div class="rules-category" id="peraturan-umum">
+                        <div class="rule-item">
+                            <div class="rule-title">
+                                <i class="fas fa-chevron-right rule-icon"></i>
+                                <h3>PENERAPAN PERATURAN</h3>
+                            </div>
+                            <div class="rule-details">
+                                <p>Semua taruhan yang diterima oleh Operator adalah didasari oleh Peraturan-peraturan berikut.</p>
+                            </div>
+                        </div>
+                        <div class="rule-item">
+                            <div class="rule-title">
+                                <i class="fas fa-chevron-right rule-icon"></i>
+                                <h3>KETIDAKCOCOKAN ANTARA BAHASA INGGRIS DENGAN BAHASA LAINNYA</h3>
+                            </div>
+                            <div class="rule-details">
+                                <p>Apabila terdapat ketidakcocokan pada nama-nama dalam Bahasa Inggris dan dalam Bahasa Non-Inggris yang digunakan pada Situs ini, nama dalam versi Bahasa Inggris-lah yang berlaku.</p>
+                            </div>
+                        </div>
+                        <div class="rule-item">
+                            <div class="rule-title">
+                                <i class="fas fa-chevron-right rule-icon"></i>
+                                <h3>PENERJEMAHAN DARI PERATURAN-PERATURAN</h3>
+                            </div>
+                            <div class="rule-details">
+                                <p>Jika terdapat perselisihan pada penerjemahan dari Peraturan-peraturan ini, maka terjemahan dari Operator untuk Peraturan-peraturan ini yang dianggap berlaku.</p>
+                            </div>
+                        </div>
+                        <div class="rule-item">
+                            <div class="rule-title">
+                                <i class="fas fa-chevron-right rule-icon"></i>
+                                <h3>METODE PERTARUHAN</h3>
+                            </div>
+                            <div class="rule-details">
+                                <p>Kami hanya menerima taruhan yang dibuat pada Situs, WAP ataupun pengaturan sebelumnya melalui telepon.</p>
+                            </div>
+                        </div>
+                        <div class="rule-item">
+                            <div class="rule-title">
+                                <i class="fas fa-chevron-right rule-icon"></i>
+                                <h3>PERINCIAN EVENT</h3>
+                            </div>
+                            <div class="rule-details">
+                                <p>Perincian event (tanggal, lokasi lapangan netral, waktu mulai, timer, kartu merah, informasi statistik pada pemain dan tim atau berita) yang ditampilkan pada Situs (termasuk perincian tampilan pada Live Center) adalah untuk informasi secara umum. Ini merupakan tanggung jawab dari Pengguna Akhir untuk memastikan dan memeriksa bahwa seluruh perincian adalah benar sebelum memasang taruhan. Operator tidak bertanggung jawab atas kesalahan, eror, keterlambatan waktu, atau kelalaian pada perincian event apa pun termasuk video stream yang ditampilkan atau yang diakses melalui Situs.</p>
+                            </div>
+                        </div>
+                        <div class="rule-item">
+                            <div class="rule-title">
+                                <i class="fas fa-chevron-right rule-icon"></i>
+                                <h3>TARUHAN MAKSIMUM</h3>
+                            </div>
+                            <div class="rule-details">
+                                <p>Nilai taruhan maksimum pada tiap taruhan adalah berbeda-beda tergantung pada jenis taruhan tertentu dan dapat berubah sewaktu-waktu tanpa pemberitahuan sebelumnya dari Operator.</p>
+                            </div>
+                        </div>
+                        <div class="rule-item">
+                            <div class="rule-title">
+                                <i class="fas fa-chevron-right rule-icon"></i>
+                                <h3>PERUBAHAN LOKASI</h3>
+                            </div>
+                            <div class="rule-details">
+                                <p>7.1 Jika terjadi perubahan lokasi (tim tuan rumah bermain sebagai tim tamu atau sebaliknya), semua taruhan pada pertandingan tersebut dinyatakan tidak berlaku.</p>
+                                <p>7.2 Jika suatu pertandingan dijadwalkan untuk dimainkan di lapangan netral, namun dimainkan pada lapangan non netral (atau sebaliknya), semua taruhan akan tetap berlaku.</p>
+                            </div>
+                        </div>
+                        <div class="rule-item">
+                            <div class="rule-title">
+                                <i class="fas fa-chevron-right rule-icon"></i>
+                                <h3>JADWAL PERTANDINGAN DIMULAI LEBIH AWAL</h3>
+                            </div>
+                            <div class="rule-details">
+                                <p>Semua taruhan yang dipasang sebelum jadwal pertandingan dimulai dinyatakan berlaku. Untuk taruhan-taruhan yang dipasang setelah jadwal pertandingan dimulai akan dibatalkan kecuali taruhan tersebut dipasang sebagai bagian dari layanan taruhan berjalan ("Live").</p>
+                            </div>
+                        </div>
+                        <div class="rule-item">
+                            <div class="rule-title">
+                                <i class="fas fa-chevron-right rule-icon"></i>
+                                <h3>FLUKTUASI HARGA</h3>
+                            </div>
+                            <div class="rule-details">
+                                <p>9.1 Semua harga dari Operator adalah bersifat pada fluktuasi setiap saat. Taruhan dinyatakan berlaku ketika harga yang dipilih oleh Pengguna Akhir diajukan dan diterima oleh Operator.</p>
+                                <p>9.2 Apabila harga yang dipilih oleh Pengguna Akhir berganti menjadi harga yang lebih baik yang berpihak pada Pengguna Akhir diantara pengajuan taruhan dan penerimaan oleh Operator, maka taruhan Pengguna Akhir akan diterima pada harga yang lebih baik.</p>
+                            </div>
+                        </div>
+                        <div class="rule-item">
+                            <div class="rule-title">
+                                <i class="fas fa-chevron-right rule-icon"></i>
+                                <h3>JENIS HARGA</h3>
+                            </div>
+                            <div class="rule-details">
+                                <p>Operator menawarkan beberapa jenis harga di bawah ini untuk taruhan:</p>
+                                <p>(a) Harga Eropa</p>
+                                <p>(b) Harga Melayu</p>
+                                <p>(c) Harga Indonesia</p>
+                                <p>(d) Harga Hong Kong</p>
+                                <p>Untuk informasi selengkapnya mengenai variasi jenis harga, silakan menghubungi divisi layanan pelanggan kami ataupun merujuk pada tutorial kami yang berada pada Situs.</p>
+                            </div>
+                        </div>
+                        <div class="rule-item">
+                            <div class="rule-title">
+                                <i class="fas fa-chevron-right rule-icon"></i>
+                                <h3>PERATURAN 72 JAM</h3>
+                            </div>
+                            <div class="rule-details">
+                                <p>Semua Hasil yang diumumkan dinyatakan final setelah 72 jam dan tidak ada pertanyaan yang akan dilayani setelah melewati periode waktu tersebut.</p>
+                            </div>
+                        </div>
+                        <div class="rule-item">
+                            <div class="rule-title">
+                                <i class="fas fa-chevron-right rule-icon"></i>
+                                <h3>PERTANDINGAN YANG DIBATALKAN</h3>
+                            </div>
+                            <div class="rule-details">
+                                <p>Jika suatu pertandingan dibatalkan untuk alasan apapun sebelum pertandingan dimulai, semua taruhan yang telah dipasang pada pertandingan tersebut dinyatakan tidak berlaku dan akan dikembalikan pada harga terhitung 1.00.</p>
+                            </div>
+                        </div>
+                        <div class="rule-item">
+                            <div class="rule-title">
+                                <i class="fas fa-chevron-right rule-icon"></i>
+                                <h3>PENUNDAAN, PENANGGUHAN, ATAU EVENT YANG TIDAK LENGKAP (PERATURAN 12 JAM)</h3>
+                            </div>
+                            <div class="rule-details">
+                                <p>Semua taruhan yang dipasang akan dikembalikan jika suatu pertandingan ditangguhkan atau ditunda, dan tidak akan dilanjutkan kembali dalam 12 jam dari jadwal yang semula telah ditentukan (kecuali jika tidak dinyatakan pada peraturan olahraga tertentu). Pengecualian tersebut hanya berlaku pada taruhan di mana telah ditentukan tanpa syarat sebelum gangguan permainan yang sebenarnya terjadi. Pada keadaan tersebut, semua taruhan akan dinyatakan berlaku.</p>
+                            </div>
+                        </div>
+                        <div class="rule-item">
+                            <div class="rule-title">
+                                <i class="fas fa-chevron-right rule-icon"></i>
+                                <h3>PENANGGUHAN TERHADAP PASARAN</h3>
+                            </div>
+                            <div class="rule-details">
+                                <p>Operator berhak untuk menangguhkan suatu pasaran atau tidak menerima taruhan kapan saja. Ketika suatu pasaran ditangguhkan, semua taruhan yang ditempatkan pada pasaran tersebut yang belum diterima oleh Operator akan ditolak. Operator juga berhak untuk menghentikan taruhan pada pasaran apa saja dan kapan saja tanpa pemberitahuan.</p>
+                            </div>
+                        </div>
+                        <div class="rule-item">
+                            <div class="rule-title">
+                                <i class="fas fa-chevron-right rule-icon"></i>
+                                <h3>MEMBATALKAN TARUHAN DIKARENAKAN KESALAHAN ATAU ERROR</h3>
+                            </div>
+                            <div class="rule-details">
+                                <p>Jika terdapat peserta yang salah (atau anggota yang salah pada tim yang ikut berpartisipasi) atau adanya kesalahan harga yang digunakan pada event apa pun atau Operator menggunakan informasi yang kurang tepat dalam menentukan harga atau taruhan atau kesalahan skor atau perincian telah dimasukkan selama taruhan berjalan ("Live") Sesi Taruhan atau taruhan yang diterima secara error, maka Operator berhak untuk membatalkan semua taruhan yang dipasang pada pertandingan atau peserta pertandingan tersebut.</p>
+                            </div>
+                        </div>
+                        <div class="rule-item">
+                            <div class="rule-title">
+                                <i class="fas fa-chevron-right rule-icon"></i>
+                                <h3>PENGEMBALIAN DANA TARUHAN DIKARENAKAN PEMBATALAN TARUHAN</h3>
+                            </div>
+                            <div class="rule-details">
+                                <p>Semua taruhan yang telah dinyatakan tidak berlaku akan mengakibatkan pada pengembalian kembali modal taruhan.</p>
+                            </div>
+                        </div>
+                        <div class="rule-item">
+                            <div class="rule-title">
+                                <i class="fas fa-chevron-right rule-icon"></i>
+                                <h3>TARUHAN YANG TIDAK WAJAR</h3>
+                            </div>
+                            <div class="rule-details">
+                                <p>Operator berhak untuk tidak menerima, menolak atau menangguhkan tanpa pemberitahuan sebelumnya pada Pengguna Akhir yang disangka melakukan kecurangan, pembajakan, penyerangan, manipulasi atau perusakan terhadap operasional taruhan Operator yang sewajarnya (termasuk juga Situs). Taruhan abnormal apa pun dinyatakan tidak berlaku tanpa pemberitahuan terlebih dahulu. Penggunaan artificial intelligence atau "bots" pada Situs adalah dilarang keras. Operator akan mengambil tindakan untuk mencegah dan mendeteksi program yang digunakan untuk menjalankan artificial intelligence (bukan manusia) untuk memanfaatkan Situs. Percobaan atau penggunaan sesungguhnya pada artificial intelligence oleh Pengguna Akhir untuk kecurangan, pembajakan, menyerang, manipulasi atau kerusakan pada operasional taruhan Operator akan menyebabkan penutupan pada akun dan/atau pembatalan taruhan, di mana tergantung pada kebijakan Operator.</p>
+                            </div>
+                        </div>
+                        <div class="rule-item">
+                            <div class="rule-title">
+                                <i class="fas fa-chevron-right rule-icon"></i>
+                                <h3>MIX PARLAY YANG TIDAK LENGKAP</h3>
+                            </div>
+                            <div class="rule-details">
+                                <p>Jika suatu event atau pertandingan pada mix parlay dibatalkan, tidak berlangsung atau tidak selesai dengan alasan apapun, pilihan taruhan yang dibatalkan/ tidak berpartisipasi tersebut dinyatakan tidak berlaku namun pilihan lainnya dari mix parlay tersebut akan tetap berlaku dengan harga yang dihitung kembali.</p>
+                            </div>
+                        </div>
+                        <div class="rule-item">
+                            <div class="rule-title">
+                                <i class="fas fa-chevron-right rule-icon"></i>
+                                <h3>PENENTUAN DARI TARUHAN</h3>
+                            </div>
+                            <div class="rule-details">
+                                <p>19.1 Pemenang dari suatu pertandingan akan ditentukan berdasarkan hasil akhir yang didapatkan dari pertandingan tersebut. Penentuan dan penyelesaian pada pemenang dari suatu pertandingan dan juga penentuan serta penyelesaian dari semua taruhan, berdasarkan pada jenis taruhan dan persyaratan dan ketentuan yang menjadi landasan pada jenis taruhan yang dimaksudkan tersebut, di mana akan diselesaikan setelah semua hasil akhir diperiksa dan diverifikasi. Operator akan berusaha sebaik mungkin untuk memeriksa dan memverifikasi semua hasil akhir yang bersangkutan juga secepat mungkin (namun dalam jangka waktu yang masuk akal) setelah mendapatkan keputusan akhir dari pertandingan tersebut. Setelah hasil akhir diperiksa, diverifikasi dan diumumkan, protes yang terjadi setelahnya, bandingan maupun keputusan yang bersifat terbalik tidak akan diakui sebagai tujuan dari bertaruh.</p>
+                                <p>19.2 Meskipun terdapat peraturan yang tercantum di Peraturan Pertaruhan Olahraga Tertentu, Peraturan Pertaruhan Olahraga dan Peraturan Olahraga Umum, Operator berhak menggunakan kebijakan tunggalnya dalam menentukan dan/atau penyelesaian pada taruhan apapun berdasarkan pada suatu jenis taruhan juga persyaratan dan ketentuan yang bersangkutan dengan jenis taruhan tersebut, kapanpun, dan dari waktu ke waktu, sebelum terdapat kesimpulan pada permainan/pertandingan/event apapun jika suatu taruhan telah dapat ditentukan tanpa syarat pada saat penentuan oleh Operator.</p>
+                            </div>
+                        </div>
+                        <div class="rule-item">
+                            <div class="rule-title">
+                                <i class="fas fa-chevron-right rule-icon"></i>
+                                <h3>PERATURAN DEAD HEAT</h3>
+                            </div>
+                            <div class="rule-details">
+                                <p>Jika terdapat dua atau lebih pemenang, pembayaran harga (dikurangi modal taruhan) akan di bagi berdasarkan jumlah pemenang dan diselesaikan sesuai dengan modal taruhan dikembalikan.</p>
+                            </div>
+                        </div>
+                        <div class="rule-item">
+                            <div class="rule-title">
+                                <i class="fas fa-chevron-right rule-icon"></i>
+                                <h3>PERTANDINGAN-PERTANDINGAN FANTASI</h3>
+                            </div>
+                            <div class="rule-details">
+                                <p>21.1 Taruhan pada pertandingan fantasi melibatkan pasangan virtual dari dua tim mana pun. Hasil dari pertandingan fantasi ditentukan oleh jumlah gol/poin yang dihasilkan oleh dua tim pada pertandingan masing-masing. Tim pemenang adalah tim yang memiliki gol/poin tertinggi, termasuk dengan handicap, jika ada.</p>
+                                <p>21.2 Tim yang dipasangkan pada pertandingan fantasi harus memulai pertandingan masing-masing di hari yang sama walaupun salah satu pertandingan mungkin berakhir lebih akhir daripada lainnya tetapi kedua pertandingan harus dimainkan pada satu sesi yang berkelanjutan (misalnya: tidak ditunda, dijadwal ulang atau ditinggalkan) untuk taruhan tersebut dinyatakan berlaku.</p>
+                            </div>
+                        </div>
+                        <div class="rule-item">
+                            <div class="rule-title">
+                                <i class="fas fa-chevron-right rule-icon"></i>
+                                <h3>KETIDAKSESUAIAN HASIL/SKOR DENGAN HASIL RESMI</h3>
+                            </div>
+                            <div class="rule-details">
+                                <p>22.1 Di mana ketika adanya perbedaan antara hasil pertandingan pada situs resmi dan hasil pada situs Operator, Operator berhak untuk menangguhkan penentuan dan/atau penyelesaian dari taruhan tersebut sampai dengan 72 jam ataupun selama waktu yang diperlukan untuk melakukan verifikasi pada hasil/skor.</p>
+                                <p>22.2 Perbedaan tersebut akan diselesaikan dengan menggunakan referensi dari rekaman video pada pertandingan tersebut dan hasil dari rekaman video yang benar akan mengungguli hasil dari situs resmi.</p>
+                            </div>
+                        </div>
+                        <div class="rule-item">
+                            <div class="rule-title">
+                                <i class="fas fa-chevron-right rule-icon"></i>
+                                <h3>LAYANAN TARUHAN BERJALAN ("LIVE")</h3>
+                            </div>
+                            <div class="rule-details">
+                                <p>23.1 Taruhan berjalan ("Live") hanya tersedia untuk olahraga yang telah ditentukan oleh Operator sebagai pasaran taruhan berjalan dan hanya pertandingan yang telah ditandai sebagai "live" atau "taruhan live" atau dengan tanda LIVE pada daftar pertandingan atau pada bagian khusus yang ditandai "LIVE" pada Situs.</p>
+                                <p>23.2 Sebuah taruhan berjalan ("Live") adalah taruhan di mana Pengguna Akhir diizinkan untuk menempatkan taruhan pada pertandingan yang sedang berlangsung hingga waktu tertentu ketika Operator memberhentikan pertaruhan pada pertandingan tersebut.</p>
+                            </div>
+                        </div>
+                        <div class="rule-item">
+                            <div class="rule-title">
+                                <i class="fas fa-chevron-right rule-icon"></i>
+                                <h3>BAYAR SEKARANG</h3>
+                            </div>
+                            <div class="rule-details">
+                                <p>24.1 Fitur Bayar Sekarang memberikan kesempatan kepada pemain untuk mengajukan pencairan cepat sebelum penentuan hasil final taruhan. Jumlah yang akan dibayarkan lebih awal lewat fitur Bayar Sekarang adalah sepenuhnya merupakan kebijakan Operator dan jumlah dapat berubah sewaktu-waktu tergantung pada kapan konfirmasi Bayar Sekarang diterima oleh Operator.</p>
+                                <p>24.2 Fitur Bayar Sekarang hanya tersedia untuk event / pertandingan dan pasaran tertentu, Live dan juga Non-Live. Operator tidak berkewajiban untuk menawarkan fitur Bayar Sekarang pada event, olahraga atau pertandingan apapun.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Olahraga Khusus -->
+                    <div class="rules-category" id="olahraga-khusus">
+                        <div class="rule-item">
+                            <div class="rule-title">
+                                <i class="fas fa-chevron-right rule-icon"></i>
+                                <h3>SEPAK BOLA</h3>
+                            </div>
+                            <div class="rule-details">
+                                <p>21.1 Kecuali jika tidak dinyatakan pada Peraturan Pertaruhan Sepak Bola, semua taruhan akan diselesaikan berdasarkan waktu bermain yang reguler (termasuk waktu jeda yang diberikan oleh wasit) tidak termasuk babak tambahan dan adu penalti.</p>
+                                <p>21.2 Jika pertandingan dijadwalkan untuk bermain di luar dari waktu bermain yang reguler (misalnya Periode waktu bermain khusus pada berbagai turnamen atau pertandingan persahabatan) semua taruhan akan diselesaikan berdasarkan hasil pada akhir pertandingan sesuai dengan waktu yang dijadwalkan tersebut.</p>
+                                <p>21.3 Kecuali jika waktu bermain non reguler yang dengan jelas tertera pada situs sebelum semua pertandingan sepak bola berlangsung, maka semua taruhan yang diterima pada pertandingan tersebut dinyatakan TIDAK BERLAKU.</p>
+                            </div>
+                        </div>
+                        <div class="rule-item">
+                            <div class="rule-title">
+                                <i class="fas fa-chevron-right rule-icon"></i>
+                                <h3>BOLA BASKET</h3>
+                            </div>
+                            <div class="rule-details">
+                                <p>8.1 Taruhan akan tetap dinyatakan berlaku jika pertandingan dihentikan dengan sisa waktu 5 menit atau kurang dari jadwal selesainya pertandingan, kecuali jika hasil telah dapat ditentukan sebelum pertandingan dihentikan.</p>
+                                <p>8.2 Penyelesaian taruhan akan didasari oleh skor akhir yang resmi termasuk Babak Tambahan (jika ada), kecuali terdapat hal lain yang ditetapkan. Apabila pasaran ditawarkan untuk waktu reguler saja dan terdapat pilihan 'Seri' maka Babak Tambahan tidak akan dihitung.</p>
+                            </div>
+                        </div>
+                        <div class="rule-item">
+                            <div class="rule-title">
+                                <i class="fas fa-chevron-right rule-icon"></i>
+                                <h3>TENIS</h3>
+                            </div>
+                            <div class="rule-details">
+                                <p>44.1 Semua taruhan dinyatakan TIDAK BERLAKU jika pertandingan tidak diselesaikan di mana dikarenakan oleh pengunduran diri atau diskualifikasi, kecuali untuk taruhan berikut ini: First Ace, First Double Fault dan Period Betting (jika taruhan ini telah ditentukan tanpa syarat).</p>
+                                <p>44.2 Semua taruhan dinyatakan TIDAK BERLAKU jika durasi permainan pada turnamen dikurangi, ditunda atau dibatalkan, kecuali untuk pasaran di mana telah ditentukan tanpa syarat.</p>
+                            </div>
+                        </div>
+                        <div class="rule-item">
+                            <div class="rule-title">
+                                <i class="fas fa-chevron-right rule-icon"></i>
+                                <h3>BOLA VOLI</h3>
+                            </div>
+                            <div class="rule-details">
+                                <p>46.1 Peraturan 12 jam tidak berlaku untuk taruhan Bola Voli.</p>
+                                <p>46.2 Semua taruhan akan diselesaikan berdasarkan waktu reguler (sesuai dengan badan pengatur kompetisi), kecuali dinyatakan berbeda, apabila tidak ada skor maka taruhan Ganjil/Genap akan diselesaikan sebagai Genap. Waktu reguler harus diselesaikan agar taruhan berlaku kecuali jika hasil dari pasaran tertentu telah dapat ditentukan.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Taruhan Langsung -->
+                    <div class="rules-category" id="taruhan-langsung">
+                        <div class="rule-item">
+                            <div class="rule-title">
+                                <i class="fas fa-chevron-right rule-icon"></i>
+                                <h3>LAYANAN TARUHAN BERJALAN ("LIVE")</h3>
+                            </div>
+                            <div class="rule-details">
+                                <p>23.1 Taruhan berjalan ("Live") hanya tersedia untuk olahraga yang telah ditentukan oleh Operator sebagai pasaran taruhan berjalan dan hanya pertandingan yang telah ditandai sebagai "live" atau "taruhan live" atau dengan tanda LIVE pada daftar pertandingan.</p>
+                                <p>23.2 Sebuah taruhan berjalan ("Live") adalah taruhan di mana Pengguna Akhir diizinkan untuk menempatkan taruhan pada pertandingan yang sedang berlangsung hingga waktu tertentu ketika Operator memberhentikan pertaruhan pada pertandingan tersebut.</p>
+                                <p>23.3 Pada taruhan berjalan ("Live") untuk taruhan Handicap Asia, terdapat dua jenis sistem skoring yang ditampilkan pada Situs:</p>
+                                <p>(a) di mana skor sementara diperbarui dan ditampilkan ("Tipe Skoring A"). Penyelesaian pada taruhan adalah ditentukan oleh hasil akhir (termasuk handicap) pada saat pertandingan berakhir atau Taruhan Berperiode (tergantung pada sifat taruhan), dikurangi dengan skor sementara pada saat penempatan dan penerimaan taruhan.</p>
+                                <p>(b) di mana skor sementara tidak ditampilkan dan melainkan skor 0-0 yang ditampilkan ("Tipe Skoring B"). Penyelesaian pada taruhan ditentukan oleh hasil akhir (termasuk handicap) pada saat pertandingan berakhir atau Taruhan Berperiode (tergantung pada sifat taruhan). Pengguna Akhir disarankan untuk memverifikasi status pertandingan sebelum menempatkan taruhan.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Pembayaran -->
+                    <div class="rules-category" id="pembayaran">
+                        <div class="rule-item">
+                            <div class="rule-title">
+                                <i class="fas fa-chevron-right rule-icon"></i>
+                                <h3>BAYAR SEKARANG</h3>
+                            </div>
+                            <div class="rule-details">
+                                <p>24.1 Fitur Bayar Sekarang memberikan kesempatan kepada pemain untuk mengajukan pencairan cepat sebelum penentuan hasil final taruhan. Jumlah yang akan dibayarkan lebih awal lewat fitur Bayar Sekarang adalah sepenuhnya merupakan kebijakan Operator dan jumlah dapat berubah sewaktu-waktu tergantung pada kapan konfirmasi Bayar Sekarang diterima oleh Operator.</p>
+                                <p>24.2 Fitur Bayar Sekarang hanya tersedia untuk event / pertandingan dan pasaran tertentu, Live dan juga Non-Live. Operator tidak berkewajiban untuk menawarkan fitur Bayar Sekarang pada event, olahraga atau pertandingan apapun.</p>
+                                <p>24.3 Operator menerapkan masa tunggu sewaktu menyetujui pengajuan Bayar Sekarang. Pengajuan hanya akan dianggap berlaku jika sudah dikonfirmasi oleh Operator. Perubahan yang terjadi pada pertandingan, pasaran ataupun odds sebelum pengajuan diterima akan mengakibatkan pengajuan ditolak. Operator memegang kebijakan penuh untuk menyetujui dan menolak pengajuan Bayar Sekarang dari pemain. Operator tidak berkewajiban untuk menyertai alasan atas penolakan pengajuan Bayar Sekarang.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Fitur Section -->
+    <section id="fitur" style="background-color: #f8f9fa;">
+        <div class="container">
+            <div class="section-title">
+                <h2>Fitur Unggulan</h2>
+                <p>Nikmati pengalaman bertaruh yang lebih baik dengan fitur-fitur terbaik kami</p>
+            </div>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <h3>Keamanan Terjamin</h3>
+                    <p>Platform kami menggunakan teknologi enkripsi terbaru untuk melindungi data dan transaksi Anda.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-bolt"></i>
+                    </div>
+                    <h3>Proses Cepat</h3>
+                    <p>Deposit dan penarikan dana diproses dengan cepat untuk kenyamanan Anda.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-mobile-alt"></i>
+                    </div>
+                    <h3>Responsif</h3>
+                    <p>Akses platform kami dari perangkat apapun dengan tampilan yang optimal.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-headset"></i>
+                    </div>
+                    <h3>Dukungan 24/7</h3>
+                    <p>Tim dukungan kami siap membantu Anda kapan saja, 24 jam sehari, 7 hari seminggu.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section id="faq">
+        <div class="container">
+            <div class="section-title">
+                <h2>Pertanyaan Umum</h2>
+                <p>Temukan jawaban untuk pertanyaan yang sering diajukan tentang platform kami</p>
+            </div>
+            <div class="faq-container">
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3>Bagaimana cara mendaftar di Ultraman Alvi?</h3>
+                        <i class="fas fa-chevron-down faq-toggle"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Untuk mendaftar, klik tombol "Daftar" di pojok kanan atas halaman, isi formulir pendaftaran dengan data yang valid, dan ikuti instruksi verifikasi yang dikirimkan ke email Anda.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3>Metode pembayaran apa saja yang diterima?</h3>
+                        <i class="fas fa-chevron-down faq-toggle"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Kami menerima berbagai metode pembayaran termasuk transfer bank, e-wallet, dan kartu kredit. Untuk daftar lengkapnya, silakan kunjungi halaman pembayaran di akun Anda.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3>Berapa lama proses penarikan dana?</h3>
+                        <i class="fas fa-chevron-down faq-toggle"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Proses penarikan dana biasanya memakan waktu 1-3 jam untuk diproses. Namun, waktu tersebut dapat bervariasi tergantung pada metode penarikan yang Anda pilih.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3>Apakah ada batasan usia untuk bergabung?</h3>
+                        <i class="fas fa-chevron-down faq-toggle"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Ya, Anda harus berusia minimal 18 tahun untuk dapat mendaftar dan menggunakan layanan kami sesuai dengan peraturan yang berlaku.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="kontak">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <h3>Ultraman Alvi</h3>
+                    <p>Platform taruhan olahraga terpercaya dengan pengalaman bermain yang aman, adil, dan menghibur.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="footer-column">
+                    <h3>Peraturan</h3>
+                    <ul class="footer-links">
+                        <li><a href="#jenis-taruhan">Jenis Taruhan</a></li>
+                        <li><a href="#peraturan-umum">Peraturan Umum</a></li>
+                        <li><a href="#olahraga-khusus">Olahraga Khusus</a></li>
+                        <li><a href="#taruhan-langsung">Taruhan Langsung</a></li>
+                        <li><a href="#pembayaran">Pembayaran</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h3>Bantuan</h3>
+                    <ul class="footer-links">
+                        <li><a href="#">Pusat Bantuan</a></li>
+                        <li><a href="#">Kontak Kami</a></li>
+                        <li><a href="#">Cara Bermain</a></li>
+                        <li><a href="#">Syarat & Ketentuan</a></li>
+                        <li><a href="#">Kebijakan Privasi</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h3>Kontak</h3>
+                    <ul class="footer-links">
+                        <li><i class="fas fa-envelope"></i> info@ultramanalvi.com</li>
+                        <li><i class="fas fa-phone"></i> +62 21 1234 5678</li>
+                        <li><i class="fas fa-map-marker-alt"></i> Jakarta, Indonesia</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="copyright">
+                <p>&copy; 2024 Ultraman Alvi. Semua Hak Dilindungi.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <div class="back-to-top">
+        <i class="fas fa-arrow-up"></i>
+    </div>
+
+    <script>
+        // Mobile Menu Toggle
+        document.querySelector('.mobile-menu').addEventListener('click', function() {
+            document.querySelector('nav').classList.toggle('active');
+        });
+
+        // Navigation Active State
+        const navLinks = document.querySelectorAll('nav a');
+        
+        navLinks.forEach(link => {
+            link.addEventListener('click', function(e) {
+                // Remove active class from all links
+                navLinks.forEach(l => l.classList.remove('active'));
+                
+                // Add active class to clicked link
+                this.classList.add('active');
+                
+                // Close mobile menu if open
+                document.querySelector('nav').classList.remove('active');
+            });
+        });
+
+        // Rules Tabs
+        const rulesTabs = document.querySelectorAll('.rules-tab');
+        const rulesCategories = document.querySelectorAll('.rules-category');
+
+        rulesTabs.forEach(tab => {
+            tab.addEventListener('click', () => {
+                // Remove active class from all tabs and categories
+                rulesTabs.forEach(t => t.classList.remove('active'));
+                rulesCategories.forEach(c => c.classList.remove('active'));
+                
+                // Add active class to clicked tab and corresponding category
+                tab.classList.add('active');
+                const tabId = tab.getAttribute('data-tab');
+                document.getElementById(tabId).classList.add('active');
+            });
+        });
+
+        // Rule Item Toggle
+        const ruleTitles = document.querySelectorAll('.rule-title');
+        
+        ruleTitles.forEach(title => {
+            title.addEventListener('click', () => {
+                title.classList.toggle('active');
+            });
+        });
+
+        // FAQ Toggle
+        const faqQuestions = document.querySelectorAll('.faq-question');
+        
+        faqQuestions.forEach(question => {
+            question.addEventListener('click', () => {
+                const faqItem = question.parentElement;
+                faqItem.classList.toggle('active');
+            });
+        });
+
+        // Back to Top Button
+        const backToTopButton = document.querySelector('.back-to-top');
+        
+        window.addEventListener('scroll', () => {
+            if (window.pageYOffset > 300) {
+                backToTopButton.classList.add('active');
+            } else {
+                backToTopButton.classList.remove('active');
+            }
+        });
+        
+        backToTopButton.addEventListener('click', () => {
+            window.scrollTo({
+                top: 0,
+                behavior: 'smooth'
+            });
+        });
+
+        // Smooth Scrolling for Anchor Links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                e.preventDefault();
+                
+                const targetId = this.getAttribute('href');
+                if(targetId === '#') return;
+                
+                const targetElement = document.querySelector(targetId);
+                if(targetElement) {
+                    window.scrollTo({
+                        top: targetElement.offsetTop - 100,
+                        behavior: 'smooth'
+                    });
+                }
+            });
+        });
+
+        // Add animation on scroll
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if(entry.isIntersecting) {
+                    entry.target.style.opacity = '1';
+                    entry.target.style.transform = 'translateY(0)';
+                }
+            });
+        }, observerOptions);
+
+        // Observe elements for animation
+        document.querySelectorAll('.feature-card, .faq-item').forEach(el => {
+            el.style.opacity = '0';
+            el.style.transform = 'translateY(20px)';
+            el.style.transition = 'opacity 0.5s ease, transform 0.5s ease';
+            observer.observe(el);
+        });
+
+        // Handle navigation for Beranda
+        document.querySelector('a[data-target="beranda"]').addEventListener('click', function(e) {
+            e.preventDefault();
+            window.scrollTo({
+                top: 0,
+                behavior: 'smooth'
+            });
+            
+            // Update active state
+            navLinks.forEach(l => l.classList.remove('active'));
+            this.classList.add('active');
+            
+            // Close mobile menu if open
+            document.querySelector('nav').classList.remove('active');
+        });
+    </script>
+</body>
+</html>
